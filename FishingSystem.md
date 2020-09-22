@@ -5,7 +5,7 @@ Cobbble Stone|	1|	0
 Dirt|	2|	0
 Iron Ingot| 	3|	0
 Gold Ingot|	4|	0
-Diamond|	5|	0
+Diamond|	6|	0
 Fish|	2|	0
 Carrot|	2|	0
 Coal|	3|	0
