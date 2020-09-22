@@ -11,8 +11,15 @@ Netherite Hoe|	1000
 ## Basic blocks
 |Item|Price|
 |:--:|:--:|
-Dirt|2
-Cobblestone|5
+Dirt|1,5
+Cobblestone|2
+Sand|2
+Brick|5
+## Wools
+|Item|Price|
+|:--:|:--:|
+[All] wool|2.5
+
 
 
 > **Updating ...**
