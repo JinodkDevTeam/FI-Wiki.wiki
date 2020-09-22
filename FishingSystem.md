@@ -15,6 +15,9 @@ Sand|	2|	0
 Netherite Scap|	N/A|	N/A
 Nether Star|	N/A|	N/A
 Log|	2|	0
+Potato|2|0
+Sugar Canes|2|0
+Cactus|3|0
 
 # Chance to get another items
 
@@ -35,7 +38,7 @@ Log|	2|	0
 |3	|0%	|20%	|30%	|20%	|20%	|7%	|3%
 |4	|5%	|30%	|30%	|20%	|10%	|4%	|1%
 |5	|10%	|40%	|30%	|10%	|5%	|5%	|0%
-|6	|N/A	|N/A	|N/A	|N/A	|N/A	|N/A	|0%
+|6	|15%	|40%	|20%	|10%	|5%	|0%	|0%
 |7	|N/A	|N/A	|N/A	|N/A	|N/A	|N/A	|0%
 |8	|N/A	|N/A	|N/A	|N/A	|N/A	|N/A	|0%
 |9	|N/A	|N/A	|N/A	|N/A	|N/A	|N/A	|0%
