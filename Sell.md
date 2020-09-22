@@ -12,5 +12,8 @@
 |Bone|1,4|90|
 |Rotten flesh|1,4|90|
 |Sand|0,78|50|
+|Cactus|0,4|30
+|Sugar cane|0,4|30
+Potato|0,3|20
 
 > **Price can be changed in updates.**
