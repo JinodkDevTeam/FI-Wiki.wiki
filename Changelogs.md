@@ -4,3 +4,9 @@
 * Add blocks and farming creatory to shop [WIP]
 ## Fix
 * Nothing
+# 0.1.12-beta
+## News
+* Add Big crafting table
+* Remove snow
+## Fix
+* Nothing.
